@@ -317,8 +317,7 @@ ZIP Bomb but in 7Z format
 # zipbomb2.zip
 
 🔐 For security reasons, the archive is password protected.
-- **Deflate** version: *zipbomb*
-- **LZMA** version: *zipbomb*
+- *zipbomb*
 
 ⚖ **Extracted size**:
 
